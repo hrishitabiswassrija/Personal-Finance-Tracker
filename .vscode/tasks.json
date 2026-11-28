@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Finance Tracker",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "main.cpp",
+                "src/Transaction.cpp",
+                "src/FinanceManager.cpp",
+                "-I",
+                "include",
+                "-o",
+                "finance_tracker"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}

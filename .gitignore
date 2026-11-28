@@ -1,0 +1,7 @@
+# Compiled program
+finance_tracker.exe
+main.exe
+
+# Personal transaction data
+data/transactions.csv
+data/transactions_backup.csv
